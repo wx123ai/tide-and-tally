@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tide &amp; Tally — a lake fishing day</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="app">
+  <section id="stage">
+    <canvas id="lake" width="920" height="660"></canvas>
+    <div id="banner" class="hidden"></div>
+    <div id="card" class="hidden"></div>
+    <div id="overlay" class="hidden"></div>
+  </section>
+  <aside id="side">
+    <header>
+      <h1>Tide <span>&amp;</span> Tally</h1>
+      <p id="subtitle">One lake, three spots, three days to the festival.</p>
+      <div id="dayline"><span id="day-label">Day 1</span><span id="clock">06:00</span><span id="phase-label">Dawn</span></div>
+      <div id="goalbar"><div id="goalfill"></div><span id="goaltext">Festival goal: earn 1200c in 3 days</span></div>
+    </header>
+    <section id="tally">
+      <div class="stat big"><label>Catch count</label><strong id="catch-count">0</strong></div>
+      <div class="stat"><label>Coins</label><strong id="coins">0c</strong></div>
+      <div class="stat"><label>Day's worth</label><strong id="day-worth">0c</strong></div>
+      <div class="stat"><label>Creel</label><strong id="creel">0/6</strong></div>
+    </section>
+    <section id="spots">
+      <h2>Fishing spot <small>keys 1 · 2 · 3</small></h2>
+      <div id="spot-row"></div>
+      <p id="spot-note"></p>
+    </section>
+    <section id="order-box">
+      <h2>Today's order</h2>
+      <p id="order-text"></p>
+    </section>
+    <section id="log-box">
+      <h2>Catch log</h2>
+      <ol id="log"></ol>
+    </section>
+    <section id="shop">
+      <h2>Lakeside shop <small>today's takings</small></h2>
+      <button id="sell-btn">Sell creel</button>
+      <div id="gear-row"></div>
+    </section>
+    <footer id="controls">
+      <p><b>Hold</b> mouse / Space to charge, <b>release</b> to cast.<br>
+      Click / Space on the big dip to hook. <b>Hold</b> to reel, <b>let go</b> when it surges.<br>
+      ←/→ aim · 1/2/3 spot · H help · M mute · P pause</p>
+    </footer>
+  </aside>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>

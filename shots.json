@@ -1,0 +1,6 @@
+[
+  { "name": "1-cover.jpg", "query": "?shot=cover&seed=7&freeze=1" },
+  { "name": "2-cast.jpg", "query": "?shot=cast&seed=7&freeze=1" },
+  { "name": "3-bite.jpg", "query": "?shot=bite&seed=7&freeze=1" },
+  { "name": "4-caught.jpg", "query": "?shot=caught&seed=7&freeze=1" }
+]
